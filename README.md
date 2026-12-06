@@ -2,7 +2,7 @@
 
 # Raghav Gupta
 
-### Android Engineer III | AI In Production
+### Software Engineer | AI In Production | Full-Stack Engineer
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RaghavGupta13)
 
@@ -16,7 +16,7 @@
 
 ```kotlin
 object Raghav {
-    val role       = "Android Engineer III"
+    val role       = "Software Engineer"
     val focus      = listOf("Kotlin", "Jetpack Compose", "Clean Architecture")
     val languages  = listOf("Kotlin", "Java", "Python", "C++", "XML")
 }
