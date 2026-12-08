@@ -2,7 +2,7 @@
 
 # Raghav Gupta
 
-### Software Engineer | AI In Production | Full-Stack Engineer
+### Android Engineer | AI In Production | Full-Stack Engineer
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RaghavGupta13)
 
